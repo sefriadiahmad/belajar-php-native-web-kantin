@@ -1,0 +1,221 @@
+/* Bagian umum */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #f8fafc;
+  margin: 0;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+/* Tahap 4: header dan nav */
+.atas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 24px;
+  background: #0f172a;
+}
+
+.logo {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #f97316;
+}
+
+.tombol-menu {
+  display: none;
+}
+
+/* Tahap 2: kartu menu */
+.wadah-menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.kartu {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.kartu p {
+  margin: 0;
+}
+
+.kartu h3 {
+  margin: 0 0 4px;
+}
+
+.habis {
+  opacity: 0.5;
+}
+
+/* Pertemuan 9: info dari PHP dan kartu yang disaring */
+.info {
+  margin: 0 0 8px;
+  color: #475569;
+}
+
+.tersembunyi {
+  display: none;
+}
+
+/* Tahap 3: tombol filter, yang aktif diberi warna */
+.filter {
+  margin-bottom: 16px;
+}
+
+.tombol-filter {
+  display: inline-block;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid #ea580c;
+  background: #ffffff;
+  color: #ea580c;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.tombol-filter.aktif {
+  background: #ea580c;
+  color: #ffffff;
+}
+
+/* Tahap 5: form dan pesan */
+fieldset {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #ea580c;
+}
+
+.pesan-error {
+  color: #dc2626;
+  font-size: 0.9rem;
+  margin: 4px 0 0;
+}
+
+.hasil-pesan {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.tombol {
+  padding: 12px 24px;
+  background: #ea580c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.bawah {
+  text-align: center;
+  color: #64748b;
+  padding: 16px;
+}
+
+/* Pertemuan 10: sapaan session dan daftar error dari server */
+.sapaan {
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.daftar-error {
+  color: #dc2626;
+}
+
+/* Pertemuan 11: kotak jumlah porsi dan tabel rincian pesanan */
+.baris-porsi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.porsi {
+  width: 70px;
+  padding: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.tabel {
+  border-collapse: collapse;
+  width: 100%;
+  background: #ffffff;
+}
+
+.tabel th,
+.tabel td {
+  border: 1px solid #cbd5e1;
+  padding: 8px;
+  text-align: left;
+}
+
+.tabel th {
+  background: #f1f5f9;
+}
+
+/* Media query selalu paling bawah */
+@media (max-width: 600px) {
+  .tombol-menu {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .nav.terbuka {
+    display: flex;
+  }
+
+  .wadah-menu {
+    grid-template-columns: 1fr;
+  }
+}
